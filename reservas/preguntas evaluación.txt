@@ -1,0 +1,26 @@
+
+1. Servidor web vs servidor de aplicaciones
+- Investiga qué hace un servidor web (ej: Nginx, Apache) y en qué se
+diferencia de un servidor de aplicaciones (ej: Gunicorn, uWSGI).
+
+Un servidor web gestiona solicitudes HTTP, gestiona archivos estáticos (HTML, CSS, imágenes) y conexiones básicas. En contraparte, un servidor de aplicaciones ejecuta código backend, procesa lógica de negocio y genera contenido dinámico, estableciendo comunicación con un servidor web.
+
+
+2. Protocolo DNS
+- Explica cómo traduce un nombre como reservasrestaurante.com en una
+dirección IP real.
+
+El protocolo DNS traduce un nombre de dominio como reservasrestaurante.com en una dirección IP. El cliente hace consulta a un servidor DNS local, el cual consulta servidores raíz, luego servidores TLD y finalmente un servidor que autoritativo para obtener una IP asociada al dominio, permitiendo así una conexión al servidor que corresponde.
+
+
+3. Modelo vs Vista en Django
+- Describe el rol de cada uno dentro del patrón MVT (Model-View-
+Template).
+
+En Django, el modelo define la estructura y lógica de datos, mientras que la vista procesa la lógica de negocio y prepara datos para mostrar. Juntos, mas Templates forman el patrón MVT.
+
+
+4. HTTPS vs HTTP
+- Explica las ventajas de usar HTTPS en un sistema donde los clientes envían datos sensibles.
+
+HTTPS cifra la comunicación entre cliente y servidor, protegiendo datos sensibles contra interceptación y ciberataques como "man-in-the-middle". Además, garantiza la autenticidad del servidor y la integridad de los datos, aumentando la confianza y seguridad en sistemas que manejan información privada.
